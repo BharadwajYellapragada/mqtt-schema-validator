@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["device_id", "temperature", "timestamp"],
+  "properties": {
+    "device_id": { "type": "string" },
+    "temperature": { "type": "number", "minimum": -50, "maximum": 150 },
+    "humidity": { "type": "number", "minimum": 0, "maximum": 100 },
+    "timestamp": { "type": "integer" }
+  },
+  "additionalProperties": false
+}

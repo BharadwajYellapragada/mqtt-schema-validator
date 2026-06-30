@@ -1,0 +1,4 @@
+{
+  "devices/+/data": "sensor_schema.json",
+  "devices/+/status": "status_schema.json"
+}
